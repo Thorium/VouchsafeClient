@@ -10,6 +10,9 @@
     <PackageLicenseExpression>Unlicense</PackageLicenseExpression>
     <Description>For vouchsafe.id. Unofficial .NET client for the Vouchsafe identity verification API: verifications, document checks, smart lookups, alerts, adverse media and risk checks.</Description>
     <PackageTags>vouchsafe.id;vouchsafe;kyc;identity;verification;aml;uk;fsharp</PackageTags>
+    <PackageProjectUrl>https://github.com/Thorium/VouchsafeClient</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Thorium/VouchsafeClient.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
     <PackageReleaseNotes>v1.2.1:
